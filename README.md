@@ -1,4 +1,4 @@
-# Power BI Guidelines Chatbot
+#  Power BI Guidelines Chatbot
 
 A RAG-powered chatbot that answers questions **only** from your uploaded PDF document. Built with Streamlit, LangChain, ChromaDB, and Groq.
 
